@@ -101389,42 +101389,6 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "-"
-		(at 129.5 71 0)
-		(layer "F.SilkS")
-		(uuid "609c3717-0c78-45c5-be6d-24f5baa8ad7b")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.1)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "+"
-		(at 135.2 71.2 0)
-		(layer "F.SilkS")
-		(uuid "d3071a23-4b53-4d83-a4bb-5fd25e636817")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.1)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "12V"
-		(at 126.3 62.4 270)
-		(layer "F.SilkS")
-		(uuid "b71a2f85-191c-4eb9-b02c-d6a8d7a16187")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.1)
-			)
-			(justify left bottom)
-		)
-	)
 	(gr_text "1300 GammaHex"
 		(at 102.35 64.85 0)
 		(layer "F.SilkS")

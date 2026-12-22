@@ -1,18 +1,19 @@
 # Bitaxe Gamma Hex 1300 – XT60 variant (rev. P04)
 
 PCB design of the Bitaxe Gamma Hex 1300 (6× BM1370) open-source Bitcoin miner with a modified power input:
-the rear 6-pin Molex connector is replaced by an **XT60 connector on the front edge**.
+the rear 6-pin Molex connector is replaced by an **XT60 connector on the front side, at the right board edge**.
 
 - Upstream design: [bitaxeorg/BitaxeGammaHex @ 0c2a232](https://github.com/bitaxeorg/BitaxeGammaHex/tree/0c2a232cd7336dbad840f4e829d85bd813e88b0d)
-- Licence: CERN-OHL-S-2.0, see [XT60/LICENSE](XT60/LICENSE). The upstream README is kept in [XT60/doc/README-original.md](XT60/doc/README-original.md).
+- Licence: CERN-OHL-S-2.0, see [LICENSE](LICENSE). The upstream README is kept in [XT60/doc/README-original.md](XT60/doc/README-original.md).
 
 ## Modification notice (CERN-OHL-S-2.0, section 3.3 b)
 
-Modified by opensourceminers.de on 20 December 2026. Changes from the upstream design:
+Modified by opensourceminers.de on 20 December 2026 and 22 December 2026. Changes from the upstream design:
 
-- **Power input:** J5 changed from the rear 6-pin Molex to an XT60PW-M through-hole connector on the front edge, facing right.
+- **Power input:** J5 changed from the rear 6-pin Molex to an XT60PW-M through-hole connector on the front side, at the right board edge, facing right.
   Pin 1 = GND, pin 2 = +12 V.
 - **Layout:** 12 V connection on In3.Cu rerouted to the new connector position, 18 vias removed.
+- **Silkscreen (22 December 2026):** front legends of the former Molex connector ("12V", "−", "+") removed. The polarity is marked next to J5.
 - **BOM part numbers clarified** (schematic connectivity unchanged):
   - L1–L4: SLC1175-271MEC (270 nH, matching the schematic value; the upstream BOM listed SLC1175-121MEC).
   - Ten 0402 100 nF positions: GRM155R71E104KE14D (25 V).

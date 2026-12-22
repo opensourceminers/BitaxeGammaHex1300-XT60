@@ -2,7 +2,7 @@
 
 Bitaxe Gamma Hex 1300 is a 6x BM1370 Open Source Bitcoin miner using [esp-miner](https://github.com/bitaxeorg/esp-miner). This project aims to provide a high-performance, energy-efficient Bitcoin mining solution using modern ASIC hardware.
 
-<img src="doc/render.png" width="400" />
+<img src="https://raw.githubusercontent.com/bitaxeorg/BitaxeGammaHex/0c2a232cd7336dbad840f4e829d85bd813e88b0d/doc/render.png" width="400" />
 
 ## Features
 
@@ -35,7 +35,7 @@ BitaxeGammaHex is designed with [KiCad](https://kicad.org) open source PCB desig
 
 ## License
 
-This project is licensed under the CERN-OHL-2-S License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the CERN-OHL-2-S License - see the [LICENSE](../LICENSE) file for details.
 
 ## Acknowledgments
 

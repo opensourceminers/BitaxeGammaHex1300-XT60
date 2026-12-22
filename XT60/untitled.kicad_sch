@@ -10972,7 +10972,7 @@
 				)
 			)
 		)
-		(property "Value" "270nH"
+		(property "Value" "120nH"
 			(at 440.69 300.99 90)
 			(effects
 				(font
@@ -11007,7 +11007,7 @@
 				(hide yes)
 			)
 		)
-		(property "PARTNO" "SLC1175-271MEC"
+		(property "PARTNO" "SLC1175-121MEC"
 			(at 440.69 303.53 90)
 			(effects
 				(font
@@ -11715,7 +11715,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "1uF"
 			(at 313.436 93.726 90)
 			(effects
 				(font
@@ -11751,7 +11751,7 @@
 				(hide yes)
 			)
 		)
-		(property "PARTNO" "GRM155R71E104KE14D"
+		(property "PARTNO" "TMK107B7105KA-T"
 			(at 314.96 96.52 90)
 			(effects
 				(font
@@ -12536,7 +12536,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps546d24s.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps546d24a.pdf"
 			(at 245.11 242.57 0)
 			(effects
 				(font
@@ -13521,7 +13521,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "3.3nF"
 			(at 60.706 114.554 90)
 			(effects
 				(font
@@ -14241,7 +14241,7 @@
 				)
 			)
 		)
-		(property "Value" "270nH"
+		(property "Value" "120nH"
 			(at 288.29 243.84 90)
 			(effects
 				(font
@@ -14276,7 +14276,7 @@
 				(hide yes)
 			)
 		)
-		(property "PARTNO" "SLC1175-271MEC"
+		(property "PARTNO" "SLC1175-121MEC"
 			(at 288.29 246.38 90)
 			(effects
 				(font
@@ -14440,7 +14440,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps546d24s.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps546d24a.pdf"
 			(at 397.51 299.72 0)
 			(effects
 				(font
@@ -16049,7 +16049,7 @@
 				)
 			)
 		)
-		(property "Value" "270nH"
+		(property "Value" "120nH"
 			(at 375.92 57.15 90)
 			(effects
 				(font
@@ -16084,7 +16084,7 @@
 				(hide yes)
 			)
 		)
-		(property "PARTNO" "SLC1175-271MEC"
+		(property "PARTNO" "SLC1175-121MEC"
 			(at 375.92 59.69 90)
 			(effects
 				(font
@@ -17179,7 +17179,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "33pF"
 			(at 152.908 249.936 0)
 			(effects
 				(font
@@ -17215,7 +17215,7 @@
 				(hide yes)
 			)
 		)
-		(property "PARTNO" "GRM155R71E104KE14D"
+		(property "PARTNO" "KGM05ACG1E330JH"
 			(at 146.05 248.92 0)
 			(effects
 				(font
@@ -18192,7 +18192,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "22uF"
 			(at 54.356 186.944 90)
 			(effects
 				(font
@@ -19920,7 +19920,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "1uF"
 			(at 91.186 225.806 90)
 			(effects
 				(font
@@ -19956,7 +19956,7 @@
 				(hide yes)
 			)
 		)
-		(property "PARTNO" "GRM155R71E104KE14D"
+		(property "PARTNO" "TMK107B7105KA-T"
 			(at 92.71 228.6 90)
 			(effects
 				(font
@@ -20379,7 +20379,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "10uF"
 			(at 50.546 105.664 90)
 			(effects
 				(font
@@ -20466,7 +20466,7 @@
 				)
 			)
 		)
-		(property "Value" "270nH"
+		(property "Value" "120nH"
 			(at 154.94 189.23 90)
 			(effects
 				(font
@@ -20501,7 +20501,7 @@
 				(hide yes)
 			)
 		)
-		(property "PARTNO" "SLC1175-271MEC"
+		(property "PARTNO" "SLC1175-121MEC"
 			(at 154.94 191.77 90)
 			(effects
 				(font
@@ -20734,7 +20734,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "10uF"
 			(at 50.546 58.674 90)
 			(effects
 				(font
@@ -21020,7 +21020,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps546d24s.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps546d24a.pdf"
 			(at 111.76 187.96 0)
 			(effects
 				(font
@@ -21389,7 +21389,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS546D24S"
+		(property "Value" "TPS82130"
 			(at 71.12 91.44 0)
 			(effects
 				(font
